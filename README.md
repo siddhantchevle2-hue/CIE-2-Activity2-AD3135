@@ -1,2 +1,7 @@
-# CIE-2-Activity2-AD3135
-CIE 2 Activity 2 Submission
+# CIE 2 - Activity 2
+
+**Student Name:** Siddhant Chevle
+
+**Roll Number:** AD3135
+
+**Reference:** https://github.com/complexiota
